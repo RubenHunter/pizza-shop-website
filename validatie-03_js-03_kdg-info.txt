@@ -1,0 +1,12 @@
+=== JS_Variabelen ===
+*** Global declared variables ***
+scripts\formValidation.js
+	toggleSortOptionsButton		2:6(depth:0)
+	sortOption          		3:6(depth:0)
+	sortDirection       		4:6(depth:0)
+	sortButton          		5:6(depth:0)
+	categorySelect      		6:6(depth:0)
+scripts\index.js
+	navbar              		4:4(depth:0)
+	sticky              		6:4(depth:0)
+	banner1             		9:4(depth:0)

@@ -1,0 +1,12 @@
+=== JS_Variabelen ===
+*** All "var" declared variables ***
+scripts\index.js
+	navbar              		4:4(depth:0)
+	sticky              		6:4(depth:0)
+	banner1             		9:4(depth:0)
+
+
+=== JS_Events ===
+*** DOM Events Level 0: <element>.on... = ... ***
+scripts\index.js
+	onscroll       	2:7

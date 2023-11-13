@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css?family=Arbutus+Slab');
+@import url('https://fonts.googleapis.com/css?family=Athiti:400,500,600');
+
+.products section a h3{
+    grid-area: naam;
+    font-size: 1.17em;
+    color: black;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    text-transform: uppercase;
+}
+
+/*============PRODUCTDETAIL PAGE===========*/
+/*breadcrumbs src: https://codepen.io/alphardex/pen/WNvLvgX*/
+.breadcrumb{
+    --breadcrumb-divider: "/";
+    --breadcrumb-divider-color: hsl(215, 13%, 70%);
+    --breadcrumb-color: black;
+    --breadcrumb-active-color: hsl(196, 78%, 61%);
+    display: flex;
+    margin: 2% 12%;
+    padding: 0;
+    list-style-type: none;
+    font-size: 1.1em;
+}
+.breadcrumb-item a {
+    position: relative;
+    text-decoration: none;
+}
+.breadcrumb-item a::before {
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0.0625rem;
+    background: currentColor;
+    transform: scaleX(0);
+    transition: .3s;
+}
+.breadcrumb-item:last-child a {
+    color: var(--breadcrumb-active-color);
+}
+.breadcrumb-item:not(:last-child) a {
+    color: black;
+}
+.breadcrumb-item a:hover::before {
+    transform: scaleX(1);
+}
+.breadcrumb-item:not(:first-child)::before {
+    content: var(--breadcrumb-divider);
+    padding-right: 0.5625rem;
+    color: var(--breadcrumb-divider-color);
+}
+
+/*Details grids*/
+.details img{
+    grid-area: FO;
+    border-top-left-radius: 15px;
+}
+.details .naamDetail{
+    grid-area: NA;
+    margin: 0 5%;
+    padding-top: 5%;
+}
+.details .prijs{
+    grid-area: PR;
+    margin: 0 5%;
+}
+.details .descriptionDetail p{grid-area: DES; font-size: 100%}
+.features {
+    grid-area: FE;
+    display: grid;
+    grid-template-areas:
+        "WE"
+        "IN"
+        "BM"
+        "NU";
+    grid-template-columns: 1fr;
+    grid-gap: 0px;
+}
+
+.features section {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.features h5 {
+    grid-area: title;
+    margin: 0;
+    text-align: right;
+}
+
+.features p {
+    grid-area: content;
+    margin: 0;
+    font-size: 70%;
+    text-align: left; /* Add this line to align content to the left */
+}
+
+/* Individual feature styles can be simplified */
+.features .featureWeight { grid-area: WE;
+    display: grid;
+    grid-template-columns: 15% 85%;
+    grid-template-rows: 1fr;
+    grid-gap: 10px;
+    grid-template-areas:
+    "TW PW";
+}
+.features .featureWeight h5{grid-area: TW}
+.features .featureWeight p{grid-area: PW}
+
+.features .featureIngredients { grid-area: IN;
+    display: grid;
+    grid-template-columns: 15% 85%;
+    grid-template-rows: 1fr;
+    gap: 10px;
+    grid-template-areas:
+    "TI PI";
+}
+.features .featureIngredients h5{grid-area: TI}
+.features .featureIngredients p{grid-area: PI}
+
+.features .featureBakingMethod { grid-area: BM;
+    display: grid;
+    grid-template-columns: 15% 85%;
+    grid-template-rows: 1fr;
+    gap: 10px;
+    grid-template-areas:
+    "TB PB";
+}
+.features .featureBakingMethod h5{grid-area: TB}
+.features .featureBakingMethod p{grid-area: PB}
+
+.features .featureNutrition { grid-area: NU;
+    display: grid;
+    grid-template-columns: 15% 85%;
+    grid-template-rows: 1fr;
+    gap: 10px;
+    grid-template-areas:
+    "TN PN";
+}
+.features .featureNutrition h5{grid-area: TN}
+.features .featureNutrition p{grid-area: PN}
+
+
+.details .descriptionDetail .size{
+    grid-area: SI;
+}
+.details .descriptionDetail .quantity{
+    grid-area: QT;
+    margin: 25px 15px 0 15px;
+}
+.details .descriptionDetail button{grid-area: AD;
+    margin-top: 25px;
+}
+/*Voor de 3 knoppen en description op de juiste plek te hebben heb je een grid in grid nodig*/
+.details .descriptionDetail{
+    grid-area: DE;
+    display: grid;
+    grid-template-areas:
+            "DES DES DES"
+            "FE  FE  FE"
+            "SI  QT  AD";
+    margin: 0 5%;
+    grid-template-rows: 30% 50% 20%;
+}
+/*onder details grid in grid voor list of allergies*/
+.details .listAllergies .listAl{
+    grid-area: LI;
+    text-align: end;
+}
+.details .listAllergies .list{
+    grid-area: AL;
+    margin-left: 2%;
+}
+.details .listAllergies{
+    grid-area: LI;
+    display: grid;
+    grid-template-areas:
+            "LI AL";
+    grid-template-columns: 45% 55%;
+}
+
+.details .size, .details .quantity{
+    margin-top: 25px;
+}
+/*main grid*/
+.details{
+    display: grid;
+    grid-template-areas:
+            "FO NA NA NA"
+            "FO PR PR PR"
+            "FO DE DE DE"
+            "FO DE DE DE"
+            "LI LI LI LI";
+    margin: 0 4%;
+    grid-template-rows: 10% 4% 38% 38% 10%;
+    box-shadow: rgb(0 0 0 / 15%) 0 0.5px 10px 0;
+    border-radius: 15px;
+}
+
+/*features*/

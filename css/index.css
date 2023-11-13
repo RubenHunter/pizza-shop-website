@@ -1,0 +1,93 @@
+main{
+    border-top: 1px solid black;
+}
+/*de sectie met 2 paragrafen selecteren en in grid zetten: section:first-child{ } -> gaat niet conflicten geven op andere paginas dus met ID werken
+ Probleem -> de 2paragraven moeten in iets steken waar de banner niet instaat -> nieuwe sectie of div
+ Oplossing -> andere css file voor aleen de index pagina
+ */
+#whyPizza{
+    display: grid;
+    margin: 50px 100px 80px;
+    grid-template-columns: 50% 50% ;
+}
+/*nu dat de 2 paragraven naast elkaar staan moet ik nog ze centreren en padding geven*/
+#whyPizza p{
+    padding: 0px 150px;
+    text-align: center;
+    white-space: pre;
+}
+#whyPizza p:first-child{
+    padding-right: 0;
+}
+#whyPizza p:last-child{
+    padding-left: 0;
+    margin-top: 0;
+}
+@media screen and (max-width: 1600px){
+    #whyPizza{
+        grid-template-columns: 100%;
+        margin: 50px 200px;
+    }
+    #whyPizza p{
+        white-space: normal;
+    }
+    #whyPizza p:first-child{
+        padding: 0;
+    }
+    #whyPizza p:last-child{
+        padding: 0;
+        margin-top: 0;
+    }
+}
+@media screen and (max-width: 600px) {
+    #whyPizza {
+        margin: 20px 30px;
+    }
+    #whyPizza p{
+        font-size: 0.8em;
+        white-space: normal;
+    }
+
+}
+/*Customer reviews*/
+.customerReviews{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 40px;
+    margin: 30px 60px;
+}
+.customerReviews section{
+    padding: 10px;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    align-content: center;
+}
+/*negatieve margin omdat je de grid-gap niet kunt aanpassen op speciefieke elementen*/
+.customerReviews h2{
+    margin-top: 60px;
+    margin-bottom: -45px;
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 28px;
+    font-family: 'Arbutus Slab', serif;
+    font-weight: inherit;
+}
+#reviewTitle{
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 0;
+}
+.customerReviews img{
+    border: 1px solid black;
+    border-radius: 50px;
+}
+.customerReviews section p{
+    text-align: center;
+}
+@media screen and (max-width: 700px){
+    .customerReviews{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+

@@ -4,24 +4,37 @@
     <meta charset="UTF-8">
     <title>Ruben's Diner |Home</title>
     <link rel="icon" type="image/ico" href="media/favicon.ico">
+    <link href="css/main.css" rel="stylesheet">
+    <link href="css/index.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
 </head>
 <body>
-<h1>Home Ruben's Diner</h1>
+<h1 class="hidetitle">Home Ruben's Diner</h1>
 <header>
-    <img src="media/Logo.png" alt="Logo">
-    <img src="https://static.takeaway.com/images/generic/heroes/271/271_italian_pizza_87.jpg" alt="banner">
 
-    <nav>
-        <h2>Menu</h2>
+    <div id="banner1" class="banner"></div>
+    <!--<img src="https://static.takeaway.com/images/generic/heroes/271/271_italian_pizza_87.jpg" id="banner" alt="banner">-->
+    <div class="bannerLogo">
+        <div class="dinerLogo">
+            <img src="media/Logo.png" alt="Logo">
+        </div>
+    </div>
+
+    <nav id="navbar">
+        <h2 class="hidetitle">Menu</h2>
         <ul>
-            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="index.html">Home</a></li>
             <li><a href="html/products.html">Products</a></li>
-            <li>
+            <li class="dropdown">
                 <a href="javascript:void(0)">Category</a>
-                <ul>
-                    <li>Pizza</li>
-                    <li>Pasta</li>
-                    <li>Panini</li>
+                <ul class="dropdown-content">
+                    <li><a href="html/products.html#pizzas">Pizza</a></li>
+                    <li><a href="html/products.html#pastas">Pasta</a></li>
+                    <li><a href="html/products.html#paninis">Panini</a></li>
                 </ul>
             </li>
             <li><a href="html/bestel.html">Bestel</a></li>
@@ -29,35 +42,42 @@
     </nav>
 
     <section>
-        <h2>Why pizza?</h2>
+        <div class="page-title foodBanner">
+            <div class="container text-center">
+                <h2>Why pizza?</h2>
+            </div>
+        </div>
+        <!--<img src="images/banner.jpg" alt="foodBanner">
+        even div zetten voor de 2 paragraven rond zetten om beide paragraven te selecteren zonder de banner mee te selecteren
+        -->
+        <div id="whyPizza">
+            <p>
+                Welcome to my diner.
+                We sell here the best of the best italic fast food in the area.
+                Don't feel like eating pizza?
+                Don't worry we got you covered with
+                our latest panini and traditional pasta recipes.</p>
 
-        <img src="media/banner.jpg" alt="foodBanner">
-
-        <p>Welcome to my diner.
-            We sell here the best of the best italic fast food in the area.
-            Don't feel like eating pizza?
-            Don't worry we got you covered with
-            our latest panini and traditional pasta recipes </p>
-
-        <p>Hey my name is Ruben Moons I chose to open a pizzeria dinner because it has been in the family for decades:
-            My grandparents has pizzerias and their parents and probably also their parents. But I really did this
-            because I have a true burning passion for italic food. I even stand in the kitchen most of the days. I truly
-            hope you will find the best in my diner.</p>
-
+            <p>
+                Hey my name is Ruben Moons I chose to open a pizzeria diner because
+                it has been in the family for decades:
+                My grandparents have pizzerias and their parents and probably also their parents.
+                But I really did this because I have a true burning passion for italic food.
+                I even stand in the kitchen most of the days.
+                I truly hope you will find the best in my diner.</p>
+        </div>
     </section>
+
 </header>
 <main>
-    <section>
+    <section class="bestSellers">
         <h2>Best Sellers</h2>
 
         <section>
             <a href="html/productDetails/pizzaMargherita.html">
-                <figure>
+
                     <img src="media/Pizza_Margherita_BestSeller.jpg" alt="Best Seller Pizza Margherita">
-                    <figcaption>
-                        <h3>Pizza Margherita</h3>
-                    </figcaption>
-                </figure>
+                        <h3 class="text-center">Pizza Margherita</h3>
 
                 <p>Handmade by our chefs with Tomato sauce, mozzarella, extra mozzarella & oregano</p>
 
@@ -66,12 +86,11 @@
 
         <section>
             <a href="html/productDetails/pizzaHawaii.html">
-                <figure>
+
                     <img src="media/Pizza_Hawaii_BestSeller.png" alt="Best Seller Pizza Hawaii">
-                    <figcaption>
-                        <h3>Pizza Hawaiian</h3>
-                    </figcaption>
-                </figure>
+
+                        <h3 class="text-center">Pizza Hawaiian</h3>
+
 
                 <p>Handmade by our chefs with skills from Italy: Tomato sauce, mozzarella, grilled ham, extra mozzarella & pineapple</p>
 
@@ -80,21 +99,19 @@
 
         <section>
             <a href="html/productDetails/paniniCaprese.html">
-                <figure>
+
                     <img src="media/Panini_Caprese_BestSeller.jpg" alt="Best Seller Panini Caprese">
-                    <figcaption>
-                        <h3>Panini Caprese</h3>
-                    </figcaption>
-                </figure>
+
+                        <h3 class="text-center">Panini Caprese</h3>
 
                 <p>Freshly from the oven this amazing piece of ciabatta contains: Tomato, Pesto</p>
 
             </a>
         </section>
     </section>
-    <section>
+    <section class="customerReviews">
         <h2>Customer Reviews</h2>
-        <p>Some of the most honest reviews ever!</p>
+        <p id="reviewTitle">Some of the most honest reviews ever!</p>
 
         <section>
             <figure>
@@ -131,52 +148,56 @@
     </section>
 </main>
 <footer>
+    <div class="footer">
+        <img  class="LO" src="media/Logo.png" alt="Logo">
 
-    <img src="media/Logo.png" alt="Logo">
-    <p>Ruben Moons</p>
+        <p class="BE">Hey my name is Ruben Moons i am 18 years old and run my own Italic food business. I am in my 1st year of studying IT in Karel De Grote Antwerpen</p>
 
-    <p>Hey my name is Ruben Moons i am 18 years old and run my own Italic food business. I am in my 1st year of studying IT in Karel De Grote Antwerpen</p>
+        <p class="T1">Opening hours</p>
 
-    <p>Opening hours</p>
+        <p class="BO1">Mon-Tue: 11:AM - 4PM
 
-    <p>Mon-Tue: 11:AM - 4PM
+            Wednesday : Closed
 
-        Wednesday : Closed
+            Thu-Fri : 11:AM - 4PM
 
-        Thu-Fri : 11:AM - 4PM
+            Sat-Sun : Closed</p>
 
-        Sat-Sun : Closed</p>
+        <p class="T2">Contact info</p>
+        <address>
+            <p class="BO2">Van Beethovenstraat 1, 2600 Antwerp
+                ruben.moons.1@student.kdg.be
+            </p>
+        </address>
 
-    <p>Contact info</p>
-    <address>
-        <p>Van Beethovenstraat 1, 2600 Antwerp
-            ruben.moons.1@student.kdg.be
-        </p>
-    </address>
+        <p class="T3">Subscribe</p>
 
-    <p>Subscribe</p>
+        <button class="BO3">Subscribe now</button>
 
-    <button>Subscribe now</button>
+        <p class="hidetitle">Socials</p>
+        <div class="SO">
+            <img id="insta" src="media/instagram.png" alt="Instagram" >
 
-    <p>Socials</p>
+            <img id="fb" src="media/facebook.png" alt="Facebook" >
 
-    <img src="media/instagram.png" alt="Instagram" >
+            <img id="twitter" src="media/twitter.png" alt="Twitter" >
 
-    <img src="media/facebook.png" alt="Facebook" >
+            <img id="share" src="media/share.png" alt="Share" >
 
-    <img src="media/twitter.png" alt="Twitter" >
+            <img id="snap" src="media/snapchat.png" alt="Snapchat" >
 
-    <img src="media/share.png" alt="Share" >
-
-    <img src="media/snapchat.png" alt="Snapchat" >
-
-    <img src="media/gmail.png" alt="Gmail" >
+            <img id="gmail" src="media/gmail.png" alt="Gmail" >
+        </div>
 
 
-    <p>Copyright</p>
-    <p>All Rights Reserved. © 2022 - 2022 Ruben's Diner</p>
 
+        <p class="hidetitle">Copyright</p>
+        <p class="CO">All Rights Reserved. © 2022 - 2022 Ruben's Diner</p>
+
+
+    </div>
 
 </footer>
+<script src="scripts/index.js"></script>
 </body>
 </html>

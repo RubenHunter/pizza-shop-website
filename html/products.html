@@ -4,507 +4,638 @@
     <meta charset="UTF-8">
     <title>Ruben's Diner |Products</title>
     <link rel="icon" type="image/ico" href="../media/favicon.ico">
+    <link href="../css/main.css" rel="stylesheet">
+    <link href="../css/products.css" rel="stylesheet">
+    <!--<link href="../css/productDetails.css" rel="stylesheet">-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
 </head>
 <body>
-<h1>Products</h1>
+<h1 class="hidetitle">Products</h1>
 <header>
-    <img src="../media/Logo.png" alt="Logo">
+    <div id="banner1" class="banner"></div>
+    <!--<img src="https://static.takeaway.com/images/generic/heroes/271/271_italian_pizza_87.jpg" id="banner" alt="banner">-->
+    <div class="bannerLogo">
+        <div class="dinerLogo">
+            <img src="../media/Logo.png" alt="Logo">
+        </div>
+    </div>
 
-    <img src="https://static.takeaway.com/images/generic/heroes/271/271_italian_pizza_87.jpg" alt="banner">
-
-    <nav>
-        <h2>Menu</h2>
+    <nav id="navbar">
+        <h2 class="hidetitle">Menu</h2>
         <ul>
             <li><a href="../index.html">Home</a></li>
-            <li><a href="products.html">Products</a></li>
-            <li>
+            <li><a class="active" href="products.html">Products</a></li>
+            <li class="dropdown">
                 <a href="javascript:void(0)">Category</a>
-                <ul>
-                    <li>Pizza</li>
-                    <li>Pasta</li>
-                    <li>Panini</li>
+                <ul class="dropdown-content">
+                    <li><a href="products.html#pizzas">Pizza</a></li>
+                    <li><a href="products.html#pastas">Pasta</a></li>
+                    <li><a href="products.html#paninis">Panini</a></li>
                 </ul>
             </li>
             <li><a href="bestel.html">Bestel</a></li>
         </ul>
     </nav>
-    <p>Products Page</p>
-    <img src="../media/banner.jpg" alt="productsBanner">
+
+    <div class="page-title foodBanner">
+        <div class="container text-center">
+            <p>Products</p>
+        </div>
+    </div>
+
 </header>
 <main>
-    <section>
+    <section class="bestSellers">
         <h2>Best Sellers</h2>
+
         <section>
-            <a href="productDetails/pizzaMargherita.html">
+            <a href="../html/productDetails/pizzaMargherita.html">
 
-                <img src="../media/Pizza_Margherita_BestSeller.jpg" alt="bestSeller1 Pizza Margherita">
+                    <img src="../media/Pizza_Margherita_BestSeller.jpg" alt="Best Seller Pizza Margherita">
 
-                <h3>Pizza Margherita</h3>
+                        <h3 class="text-center">Pizza Margherita</h3>
+
+
+                <p>Handmade by our chefs with Tomato sauce, mozzarella, extra mozzarella & oregano</p>
+
             </a>
-            <p>Handmade by our chefs with Tomato sauce, mozzarella, extra mozzarella & oregano</p>
         </section>
+
         <section>
-            <a href="productDetails/pizzaHawaii.html">
+            <a href="../html/productDetails/pizzaHawaii.html">
 
-                <img src="../media/Pizza_Hawaii_BestSeller.png" alt="bestSeller2 Pizza Hawaii">
+                    <img src="../media/Pizza_Hawaii_BestSeller.png" alt="Best Seller Pizza Hawaii">
 
-                <h3>Pizza Hawaiian</h3>
+                        <h3 class="text-center">Pizza Hawaiian</h3>
+
+
+                <p>Handmade by our chefs with skills from Italy: Tomato sauce, mozzarella, grilled ham, extra mozzarella & pineapple</p>
+
             </a>
-            <p>Handmade by our chefs with skills from Italy: Tomato sauce, mozzarella, grilled ham, extra mozzarella &
-                pineapple</p>
         </section>
+
         <section>
-            <a href="productDetails/paniniCaprese.html">
+            <a href="../html/productDetails/paniniCaprese.html">
 
-                <img src="../media/Panini_Caprese_BestSeller.jpg" alt="bestSeller3 Panini Caprese">
+                    <img src="../media/Panini_Caprese_BestSeller.jpg" alt="Best Seller Panini Caprese">
 
-                <h3>Panini Caprese</h3>
+                        <h3 class="text-center">Panini Caprese</h3>
+
+
+                <p>Freshly from the oven this amazing piece of ciabatta contains: Tomato, Pesto</p>
+
             </a>
-            <p>Freshly from the oven this amazing piece of ciabatta contains: Tomato, Pesto</p>
         </section>
     </section>
-
+    <input type="radio" id="All" name="categories" value="All" checked>
+    <input type="radio" id="Chicken" name="categories" value="Chicken">
+    <input type="radio" id="Spicy" name="categories" value="Spicy">
+    <input type="radio" id="Haram" name="categories" value="Haram">
+    <input type="radio" id="Vegan" name="categories" value="Vegan">
+    <input type="radio" id="GlutenFree" name="categories" value="GlutenFree">
     <aside>
         <h2>Filter</h2>
-        <label for="chicken">Chicken:</label>
-        <input type="checkbox" id="chicken">
-        <label for="spicy">Spicy: </label>
-        <input type="checkbox" id="spicy">
-        <label for="haram">Haram: </label>
-        <input type="checkbox" id="haram">
-        <label for="vegan">Vegan: </label>
-        <input type="checkbox" id="vegan">
-        <label for="gluten">GlutenFree: </label>
-        <input type="checkbox" id="gluten">
+        <ol class="filters">
+            <li>
+                <label for="All">All</label>
+            </li>
+            <li>
+                <label for="Chicken">Chicken</label>
+            </li>
+            <li>
+                <label for="Spicy">Spicy</label>
+            </li>
+            <li>
+                <label for="Haram">Haram</label>
+            </li>
+            <li>
+                <label for="Vegan">Vegan</label>
+            </li>
+            <li>
+                <label for="GlutenFree">GlutenFree</label>
+            </li>
+        </ol>
+        <ul class="sorting">
+            <li>
+                <label for="search">Search:</label>
+                <input type="text" id="search" name="search" placeholder="Search...">
+                <button id="searchButton">Search</button>
+            </li>
+            <li>
+                <label for="minPrice">Min Price:</label>
+                <input type="number" id="minPrice" min="0" max="20" value="0">
+                <label for="maxPrice">Max Price:</label>
+                <input type="number" id="maxPrice" min="0" max="20" value="20">
+            </li>
+            <li>
+                <button id="toggleSortOptions">Sorting Options</button>
+                <select id="category" class="hidden">
+                    <option value="">All</option>
+                    <option value="Pizza">Pizza</option>
+                    <option value="Pasta">Pasta</option>
+                    <option value="Panini">Panini</option>
+                </select>
+                <select id="sortOption" class="hidden">
+                    <option value="name">Name</option>
+                    <option value="price">Price</option>
+                </select>
+                <select id="sortDirection" class="hidden">
+                    <option value="asc">Ascending</option>
+                    <option value="desc">Descending</option>
+                </select>
+                <button id="sortButton" class="hidden">Sort</button>
+            </li>
+        </ul>
     </aside>
+
     <article>
-        <h2>All products</h2>
-        <section>
+        <h2 class="hidetitle">All products</h2>
+        <section class="products" id="productsSection">
             <h3 id="pizzas">Pizzas</h3>
-            <section>
+            <section class="sold-out" data-category="">
                 <a href="productDetails/pizzaHam.html">
                     <img src="../media/Pizza_Ham.jpg" alt="Pizza Ham">
                     <h4>Pizza Ham</h4>
                 </a>
-                <p>€11.00</p>
-                <p>Tomato sauce, Mozzarella & Ham</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€11</p>
+                <p class="description">Tomato sauce, Mozzarella & Ham</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="">
                 <a href="productDetails/pizzaPepperoni.html">
 
                     <img src="../media/Pizza_Pepperoni.jpg" alt="Pizza Pepperoni">
 
                     <h4>Pizza Pepperoni</h4>
                 </a>
-                <p>€11</p>
-                <p>Tomato sauce, Mozzarella & Pepperoni</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€11</p>
+                <p class="description">Tomato sauce, Mozzarella & Pepperoni</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="Vegan">
                 <a href="productDetails/pizzaMargherita.html">
 
                     <img src="../media/Pizza_Margherita.jpg" alt="Pizza Margherita">
 
                     <h4>Pizza Margherita</h4>
                 </a>
-                <p>€11</p>
-                <p>Tomato sauce, Mozzarella & oregano</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€11</p>
+                <p class="description">Tomato sauce, Mozzarella & oregano</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section class="products new-arrival" data-category="">
                 <a href="productDetails/pizzaHawaii.html">
 
                     <img src="../media/Pizza_Hawaii.jpg" alt="Pizza Hawaii">
 
                     <h4>Pizza Hawaii</h4>
                 </a>
-                <p>€11</p>
-                <p>Tomato sauce, mozzarella, grilled ham & pineapple</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€11</p>
+                <p class="description">Tomato sauce, mozzarella, grilled ham & pineapple</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="Chicken Haram">
                 <a href="productDetails/pizzaBBQChicken.html">
 
                     <img src="../media/Pizza_BBQChicken.jpg" alt="Pizza BBQChicken">
 
                     <h4>Pizza BBQ Chicken</h4>
                 </a>
-                <p>€13</p>
-                <p>Tomato sauce, mozzarella, onion, bell pepper, chicken & a swirl of BBQ sauce</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€13</p>
+                <p class="description">Tomato sauce, mozzarella, onion, bell pepper, chicken & a swirl of BBQ sauce</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section class="products limited-edition" data-category="Chicken Spicy">
                 <a href="productDetails/pizzaSpicyChickenMix.html">
 
                     <img src="../media/Pizza_SpicyChickenMix.jpg" alt="Pizza SpicyChickenMix">
 
                     <h4>Pizza Spicy Chicken Mix</h4>
                 </a>
-                <p>€12</p>
-                <p>Tomato sauce, mozzarella, chicken kebab, grilled chicken, onion, mixed jalapeno, mushrooms and
+                <p class="prijs">€12</p>
+                <p class="description">Tomato sauce, mozzarella, chicken kebab, grilled chicken, onion, mixed jalapeno, mushrooms and
                     samourai
                     sauce</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="GlutenFree">
                 <a href="productDetails/pizzaGlutenFreeAmerican.html">
 
                     <img src="../media/Pizza_GlutenFreeAmerican.jpg" alt="Pizza GlutenFreeAmerican">
 
                     <h4>Pizza (Gluten-free) American</h4>
                 </a>
-                <p>€11</p>
-                <p>Gluten free bodom, tomato sauce, mozzarella and pepperoni</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€11</p>
+                <p class="description">Gluten free bodom, tomato sauce, mozzarella and pepperoni</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="Chicken Spicy">
                 <a href="productDetails/pizzaChickenKebab.html">
 
                     <img src="../media/Pizza_ChickenKebab.jpg" alt="Pizza ChickenKebab">
 
                     <h4>Pizza Chicken Kebab</h4>
                 </a>
-                <p>€12</p>
-                <p>Tomato sauce, mozzarella, chicken kebab, onion, peppers and samourai sauce</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€12</p>
+                <p class="description">Tomato sauce, mozzarella, chicken kebab, onion, peppers and samourai sauce</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="">
                 <a href="productDetails/pizzaBBQGrill.html">
 
                     <img src="../media/Pizza_BBQGrill.jpg" alt="Pizza BBQGrill">
 
                     <h4>Pizza BBQ Grill</h4>
                 </a>
-                <p>€12</p>
-                <p>BBQ sauce, mozzarella cheese, onion, ground beef, bacon & a swirl of BBQ sauce</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€12</p>
+                <p class="description">BBQ sauce, mozzarella cheese, onion, ground beef, bacon & a swirl of BBQ sauce</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="Chicken Spicy">
                 <a href="productDetails/pizzaHotSpicy.html">
 
                     <img src="../media/Pizza_HotSpicy.jpg" alt="Pizza HotSpicy">
 
                     <h4>Pizza Hot & Spicy</h4>
                 </a>
-                <p>€12</p>
-                <p>Tomato sauce, mozzarella, chicken, onion, paprika, pepperoni & red peppers</p>
-                <select>
-                    <option>Regular (25cm)</option>
-                    <option>Medium (30cm)</option>
-                    <option>Large (35cm)</option>
-                    <option>XXL (40cm)</option>
-                </select>
-                <select>
-                    <option>1</option>
-                    <option>2</option>
-                    <option>3</option>
-                    <option>4</option>
-                    <option>5</option>
-                    <option>6</option>
-                    <option>7</option>
-                    <option>8</option>
-                    <option>9</option>
-                </select>
+                <p class="prijs">€12</p>
+                <p class="description">Tomato sauce, mozzarella, chicken, onion, paprika, pepperoni & red peppers</p>
+                <div class="size">
+                    <select>
+                        <option>Regular (25cm)</option>
+                        <option>Medium (30cm)</option>
+                        <option>Large (35cm)</option>
+                        <option>XXL (40cm)</option>
+                    </select>
+                </div>
+                <div class="quantity">
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                    </select>
+                </div>
+
                 <button>Add</button>
             </section>
         </section>
-        <section>
+        <section class="products2">
             <h3 id="pastas">Pastas</h3>
-            <section>
+            <section data-category="Haram">
                 <a href="productDetails/pastaBolognese.html">
 
                     <img src="../media/Pasta_Bolognese.jpg" alt="Pasta Bolognese">
 
                     <h4>Pasta Bolognaise</h4>
                 </a>
-                <p>€12</p>
-                <p>bolognaises auce and mozzarella cheese</p>
+                <p class="prijs">€12</p>
+                <p class="description">bolognaises auce and mozzarella cheese</p>
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="">
                 <a href="productDetails/pastaCreamyPolo.html">
 
                     <img src="../media/Pasta_CreamyPolo.jpg" alt="Pasta CreamyPolo">
 
                     <h4>Creamy polo</h4>
                 </a>
-                <p>€12</p>
-                <p>Chicken, onion, mushrooms & cream sauce</p>
+                <p class="prijs">€12</p>
+                <p class="description">Chicken, onion, mushrooms & cream sauce</p>
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="Chicken">
                 <a href="productDetails/pastaPestoChicken.html">
 
                     <img src="../media/Pasta_PestoChicken.jpg" alt="Pasta PestoChicken">
 
                     <h4>Pesto Chicken</h4>
                 </a>
-                <p>€12</p>
-                <p>Chicken, pesto & cream sauce</p>
+                <p class="prijs">€12</p>
+                <p class="description">Chicken, pesto & cream sauce</p>
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="">
                 <a href="productDetails/pastaScampi.html">
 
                     <img src="../media/Pasta_Scampi.jpg" alt="Pasta Scampi">
 
                     <h4>Pasta scampi</h4>
                 </a>
-                <p>€12</p>
-                <p>Scampi & Cream sauce</p>
+                <p class="prijs">€12</p>
+                <p class="description">Scampi & Cream sauce</p>
                 <button>Add</button>
             </section>
         </section>
-        <section>
+        <section class="products3">
             <h3 id="paninis">Paninis</h3>
-            <section>
+            <section data-category="Haram">
                 <a href="productDetails/paniniHam&Cheese.html">
 
                     <img src="../media/Panini_Ham&Cheese.jpg" alt="Panini Ham&Cheese">
 
                     <h4>Panini ham & cheese</h4>
                 </a>
-                <p>€8</p>
-                <p>Ham, Cheese</p>
+                <p class="prijs">€8</p>
+                <p class="description">Ham, Cheese</p>
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="">
                 <a href="productDetails/paniniCaprese.html">
 
                     <img src="../media/Panini_Caprese.jpg" alt="Panini Caprese">
 
                     <h4>Panini Caprese</h4>
                 </a>
-                <p>€9</p>
-                <p>Tomatoes, Pesto & Mozzarella</p>
+                <p class="prijs">€9</p>
+                <p class="description">Tomatoes, Pesto & Mozzarella</p>
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="Chicken">
                 <a href="productDetails/paniniChickenCajun.html">
 
                     <img src="../media/Panini_ChickenCajun.jpg" alt="Panini ChickenCajun">
 
                     <h4>Panini Chicken Cajun</h4>
                 </a>
-                <p>€10</p>
-                <p>Chicken, BBQ sauce and Mozzarella</p>
+                <p class="prijs">€10</p>
+                <p class="description">Chicken, BBQ sauce and Mozzarella</p>
                 <button>Add</button>
             </section>
-            <section>
+            <section data-category="Chicken Spicy">
                 <a href="productDetails/paniniChickenPepper.html">
 
                     <img src="../media/Panini_ChickenPepper.jpg" alt="Panini ChickenPepper">
 
                     <h4>Panini Chicken Pepper</h4>
                 </a>
-                <p>€8</p>
-                <p>Chicken, Black peppersauce and mozzarella</p>
+                <p class="prijs">€8</p>
+                <p class="description">Chicken, Black peppersauce and mozzarella</p>
                 <button>Add</button>
             </section>
         </section>
     </article>
 </main>
 <footer>
+    <div class="footer">
+        <img  class="LO" src="../media/Logo.png" alt="Logo">
 
-    <img src="../media/Logo.png" alt="Logo">
-    <p>Ruben Moons</p>
+        <p class="BE">Hey my name is Ruben Moons i am 18 years old and run my own Italic food business. I am in my 1st year of studying IT in Karel De Grote Antwerpen</p>
+
+        <p class="T1">Opening hours</p>
+
+        <p class="BO1">
+            Mon-Tue: 11:AM - 4PM
+
+            Wednesday : Closed
+
+            Thu-Fri : 11:AM - 4PM
+
+            Sat-Sun : Closed</p>
+
+        <p class="T2">Contact info</p>
+        <address>
+            <p class="BO2">Van Beethovenstraat 1, 2600 Antwerp
+                ruben.moons.1@student.kdg.be
+            </p>
+        </address>
+
+        <p class="T3">Subscribe</p>
+
+        <button class="BO3">Subscribe now</button>
+
+        <p class="hidetitle">Socials</p>
+        <div class="SO">
+            <img id="insta" src="../media/instagram.png" alt="Instagram" >
+
+            <img id="fb" src="../media/facebook.png" alt="Facebook" >
+
+            <img id="twitter" src="../media/twitter.png" alt="Twitter" >
+
+            <img id="share" src="../media/share.png" alt="Share" >
+
+            <img id="snap" src="../media/snapchat.png" alt="Snapchat" >
+
+            <img id="gmail" src="../media/gmail.png" alt="Gmail" >
+        </div>
 
 
-    <p>Opening hours</p>
 
-    <p>Mon-Tue: 11:AM - 4PM
-
-        Wednesday : Closed
-
-        Thu-Fri : 11:AM - 4PM
-
-        Sat-Sun : Closed</p>
-
-    <p>Contact info</p>
-
-    <address>
-        <p>Van Beethovenstraat 1, 2600 Antwerp
-            ruben.moons.1@student.kdg.be
-        </p>
-    </address>
-
-    <p>Subscribe</p>
-
-    <button>Subscribe now</button>
-
-    <p>Socials</p>
-
-    <img src="../media/instagram.png" alt="Instagram" >
-
-    <img src="../media/facebook.png" alt="Facebook" >
-
-    <img src="../media/twitter.png" alt="Twitter" >
-
-    <img src="../media/share.png" alt="Share" >
-
-    <img src="../media/snapchat.png" alt="Snapchat" >
-
-    <img src="../media/gmail.png" alt="Gmail" >
+        <p class="hidetitle">Copyright</p>
+        <p class="CO">All Rights Reserved. © 2022 - 2022 Ruben's Diner</p>
 
 
-    <p>Copyright</p>
-    <p>All Rights Reserved. © 2022 - 2022 Ruben's Diner</p>
-
+    </div>
 
 </footer>
+<script src="../scripts/index.js"></script>
+<script src="../scripts/formValidation.js"></script>
 </body>
 </html>
