@@ -1,24 +1,34 @@
 @import url('https://fonts.googleapis.com/css?family=Arbutus+Slab');
 @import url('https://fonts.googleapis.com/css?family=Athiti:400,500,600');
+
 /*TO DO
 - css toevoegen aan elke detail pagina
 */
 
 /*algemeen*/
-*{
+:root {
+    --gradient1: linear-gradient(to right, red, yellow);
+    --gradient2: linear-gradient(to right, orange, orangered);
+}
+
+* {
     box-sizing: border-box;
 }
-body{
+
+body {
     margin: 0;
     font-family: 'Athiti', sans-serif;
 }
-p{
+
+p {
     font-size: 1.2em;
 }
+
 figcaption {
     display: none;
 }
-.page-title p{
+
+.page-title p {
     font-size: 38px;
     color: #ffffff;
     font-family: 'Arbutus Slab', serif;
@@ -30,15 +40,17 @@ figcaption {
     margin-inline-end: 0;
     font-weight: bold;
 }
+
 /*navbar*/
-nav{
-    background-image: linear-gradient(to right, red , yellow);
+nav {
+    background-image: var(--gradient1);
     padding: 10px 0 10px;
     display: grid;
     z-index: 3;
 
 }
-nav ul{
+
+nav ul {
     list-style-type: none;
     margin: auto;
     padding: 0;
@@ -50,34 +62,38 @@ nav ul{
     */
 }
 
-nav li{
+nav li {
     margin: 0 10px;
 }
 
-nav a{
+nav a {
     display: block;
     color: white;
     text-align: center;
     padding: 14px 40px;
-    background-image: linear-gradient(to right, orange , orangered);
+    background-image: var(--gradient2);
     text-decoration: none;
     border: 1px solid #FFEA17;
     border-radius: 15px;
 
 }
-nav a:hover{
+
+nav a:hover {
     background: orangered;
 }
+
 /*gaat nog gebruikt worden met javascript later*/
 .sticky {
     position: fixed;
     top: 0;
     width: 100%;
 }
-.active{
+
+.active {
     background: orangered;
     border: 2px solid #7BD400;
 }
+
 /*category dropdown*/
 /*dropdown button*/
 nav li a:hover, .dropdown:hover {
@@ -89,79 +105,87 @@ nav li a:hover, .dropdown:hover {
 .dropdown-content {
     display: none;
     position: absolute;
-    background-image: linear-gradient(to right, orange , orangered);
+    background-image: var(--gradient2);
     min-width: 105px;
     z-index: 2;
     border-radius: 20px;
 }
+
 /*nav ul li ul li*/
-.dropdown-content li{
+.dropdown-content li {
     margin: 0px;
     border: 1px solid black;
     width: 100%;
 }
+
 /*de bovenste van dropdown alleen topradius hebben zodat het matched met de nav ul li ul*/
-.dropdown-content li:first-child{
+.dropdown-content li:first-child {
     border-top-left-radius: 20px;
     border-top-right-radius: 20px;
     border-bottom: 0;
 }
+
 /*de onderste van dropdown alleen botom radius zodat het matched met de nav ul li ul, alleen de middelste hoeft geen radius te hebben omdat het in het midden bevind zinder hoeken van de nav ul li ul*/
-.dropdown-content li:last-child{
+.dropdown-content li:last-child {
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
     border-top: 0;
 }
+
 /*nav ul li ul li a*/
 .dropdown-content a {
-    color: white;
     padding: 12px 40px;
     text-decoration: none;
     display: block;
-    text-align: center;
     background: none;
     border: 0;
 }
+
 /*wanneer je met je muis over de dropdown items hoovered de border radius weg doen want die heb je alleen nodig bij de 1ste en laatste*/
 .dropdown-content a:hover {
     background-color: orangered;
     border-radius: 0;
 }
+
 /*de border radius aanpassen van de 1ste en laaste dropdown a*/
 .dropdown-content li:first-child a:hover {
     border-radius: 20px 20px 0 0;
 }
+
 .dropdown-content li:last-child a:hover {
     border-radius: 0 0 20px 20px;
 }
+
 /*het dropdown menu laten zien wanneer je over de category button hoovered door het in block te zetten*/
 .dropdown:hover .dropdown-content {
     display: block;
 }
+
 /*==================End nav==================*/
 
-.hidetitle{
+.hidetitle {
     position: absolute;
     width: 1px;
     height: 1px;
     overflow: hidden;
-    left:-10000px;
+    left: -10000px;
 }
-.text-center{
+
+.text-center {
     text-align: center;
 }
+
 /*de 2de banner op elke pagina dat zich bevind onder het menu met "zwarte laag" p[ juist positie zetten*/
-.foodBanner{
+.foodBanner {
     padding: 150px 0 150px;
-    background: url(../media/banner.jpg) no-repeat;
-    background-attachment: fixed;
     background-size: cover;
-    background-position: 0 0;
+    background: url(../media/banner.jpg) no-repeat fixed 0 0;
     position: relative;
 }
+
 /*"zwarte laag" over de achtergrond foto*/
-.page-title::before{
-    background: #010101;
+.page-title::before {
+    background: black;
     content: "";
     height: 100%;
     left: 0;
@@ -171,7 +195,8 @@ nav li a:hover, .dropdown:hover {
     z-index: 1;
     opacity: 0.8;
 }
-.page-title .container{
+
+.page-title .container {
     width: 100%;
     padding-right: 15px;
     padding-left: 15px;
@@ -183,15 +208,15 @@ nav li a:hover, .dropdown:hover {
 }
 
 /*de tekst in het midden van de foodbanner*/
-.page-title h2{
+.page-title h2 {
     font-size: 38px;
-    color: #ffffff;
+    color: white;
     font-family: 'Arbutus Slab', serif;
     padding: 0;
 }
 
 /*banner met logo boven het menu op elke pagina*/
-.banner{
+.banner {
     background: url("https://static.takeaway.com/images/generic/heroes/271/271_italian_pizza_87.jpg");
     background-size: cover;
     width: 100%;
@@ -203,7 +228,7 @@ nav li a:hover, .dropdown:hover {
 }
 
 /*zwarte schaduw gradient op de banner voor een mooi effect*/
-.banner:after{
+.banner:after {
     content: '';
     background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0));
     height: 300px;
@@ -213,11 +238,12 @@ nav li a:hover, .dropdown:hover {
 }
 
 /*logo*/
-.bannerLogo{
+.bannerLogo {
     padding: 90px 90px 86px;
     max-width: 100%;
 }
-.dinerLogo{
+
+.dinerLogo {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -228,32 +254,36 @@ nav li a:hover, .dropdown:hover {
 }
 
 /*Best Sellers*/
-.bestSellers{
+.bestSellers {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-gap: 40px;
     margin: 30px 60px;
 }
-.bestSellers section{
+
+.bestSellers section {
     padding: 10px;
     display: grid;
     align-items: center;
     justify-items: center;
     border: 1px solid black;
     border-radius: 20px;
-    background-image: linear-gradient(to right, orange , orangered);
+    background-image: var(--gradient2);
 }
-.bestSellers h2{
+
+.bestSellers h2 {
     grid-column: 1 / -1;
     text-align: center;
     font-size: 28px;
     font-family: 'Arbutus Slab', serif;
     font-weight: inherit;
 }
-.bestSellers a{
+
+.bestSellers a {
     text-decoration: none;
 }
-.bestSellers img{
+
+.bestSellers img {
     border: 1px solid black;
     border-radius: 10px;
     margin-left: auto;
@@ -261,13 +291,15 @@ nav li a:hover, .dropdown:hover {
     display: block;
     width: 80%;
 }
-.bestSellers h3{
+
+.bestSellers h3 {
     color: black;
     font-size: 1.7em;
     margin-bottom: 0;
     margin-top: 18px;
 }
-.bestSellers p{
+
+.bestSellers p {
     background: white;
     margin-left: 25px;
     margin-right: 25px;
@@ -276,31 +308,35 @@ nav li a:hover, .dropdown:hover {
     border-radius: 10px;
     color: black;
 }
+
 /*responsive media quaries for best sellers*/
 @media screen and (max-width: 1800px) {
-    .bestSellers{
+    .bestSellers {
         grid-template-columns: repeat(2, 1fr);
     }
 
 }
+
 @media screen and (max-width: 1200px) {
-    .bestSellers{
+    .bestSellers {
         grid-template-columns: repeat(1, 1fr);
     }
 }
 
 
 /*=================FOOTER==================*/
-.LO{
+.LO {
     grid-area: LO;
 }
-.BE{
+
+.BE {
     grid-area: BE;
     padding: 0 4%;
     font-size: 1.1em;
 }
+
 /*voor alle titels*/
-.T1, .T2, .T3{
+.T1, .T2, .T3 {
     border-bottom: 1px dashed rgba(207, 166, 113, 0.5);
     width: 90%;
     justify-self: start;
@@ -308,34 +344,41 @@ nav li a:hover, .dropdown:hover {
     font-size: 24px;
     padding: 0 0 10px 0;
 }
+
 /*voor alle body*/
-.BO1, .BO2, .BO3{
+.BO1, .BO2, .BO3 {
     align-self: start;
     justify-self: start;
     margin-top: 0;
     font-size: 1.1em;
 }
-.T1{
+
+.T1 {
     grid-area: T1;
 
 }
-.BO1{
+
+.BO1 {
     grid-area: BO1;
 
 }
-.T2{
+
+.T2 {
     grid-area: T2;
 }
-.BO2{
+
+.BO2 {
     grid-area: BO2;
 }
-.T3{
+
+.T3 {
     grid-area: T3;
 }
+
 /*button styling*/
-.BO3{
+.BO3 {
     grid-area: BO3;
-    background-image: linear-gradient(to right, orange , orangered);
+    background-image: var(--gradient2);
     color: #fff;
     font-size: 16px;
     font-weight: bold;
@@ -346,7 +389,8 @@ nav li a:hover, .dropdown:hover {
     border: none;
     cursor: pointer;
 }
-.SO{
+
+.SO {
     grid-area: SO;
     display: grid;
     grid-template-areas:
@@ -357,16 +401,18 @@ nav li a:hover, .dropdown:hover {
     align-content: center;
     justify-content: center;
     grid-gap: 20%;
-    background-image: linear-gradient(to right, orange , orangered);
+    background-image: var(--gradient2);
     width: 75%;
     height: 70%;
     padding: 10%;
     border-radius: 10px;
 }
-.SO img{
+
+.SO img {
     margin: 15%;
 }
-.CO{
+
+.CO {
     grid-area: CO;
     border-top: 1px dashed rgba(207, 166, 113);
     width: 100%;
@@ -375,17 +421,35 @@ nav li a:hover, .dropdown:hover {
     background: black;
 
 }
+
 /*alle social grid areas*/
-#insta{grid-area: in;}
-#fb{grid-area: fb;}
-#twitter{grid-area: twitter;}
-#share{grid-area: share;}
-#snap{grid-area: snap;}
-#gmail{grid-area: gmail;}
+#insta {
+    grid-area: in;
+}
+
+#fb {
+    grid-area: fb;
+}
+
+#twitter {
+    grid-area: twitter;
+}
+
+#share {
+    grid-area: share;
+}
+
+#snap {
+    grid-area: snap;
+}
+
+#gmail {
+    grid-area: gmail;
+}
 
 
 /*achtergrond footer etc*/
-footer{
+footer {
     background-image: url(../media/footer.jpg);
     background-position: center center;
     background-repeat: no-repeat;
@@ -395,7 +459,7 @@ footer{
     padding-bottom: 0px;
 }
 
-footer:before{
+footer:before {
     background: #010101;
     content: "";
     height: 97%;
@@ -407,7 +471,8 @@ footer:before{
     opacity: 0.8;
     border-top: 5px solid rgba(207, 166, 113);
 }
-.footer{
+
+.footer {
     display: grid;
     grid-template-areas:
             "LO T1 T2 T3 SO"
@@ -420,8 +485,8 @@ footer:before{
     color: white;
     z-index: 1;
     position: relative;
-    /*background-image: linear-gradient(to right, orange , orangered);*/
 }
-.footer:last-child{
+
+.footer:last-child {
 
 }

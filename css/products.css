@@ -5,27 +5,40 @@
 .products3 = paninis
 ik heb geprobeerd zoveel mogelijk css van vorige delen te gebruiken zodat er zo weinig mogelijk duplicatie is
 */
+:root {
+    --label-active-color: #49b293;
+    --box-shadow: rgb(0 0 0 / 15%) 0 0.5px 10px 0;
+}
+
 .hidden {
     display: none;
 }
-aside{
+
+aside {
     text-align: center;
     margin: 70px 10px 0;
 }
-aside ul{
+
+aside ul {
     list-style: none;
 }
+
 input[type="radio"] {
     position: absolute;
     left: -9999px;
 }
+
 /*filters zelf*/
-aside .filters{
+aside .filters {
     text-align: center;
     margin-bottom: 2rem;
 }
-aside .filters *{display: inline-block;}
-aside .filters label{
+
+aside .filters * {
+    display: inline-block;
+}
+
+aside .filters label {
     padding: 0.5rem 1rem;
     margin-bottom: 0.25rem;
     border-radius: 2rem;
@@ -34,17 +47,17 @@ aside .filters label{
     cursor: pointer;
     transition: all 0.1s;
 }
-aside .filters label:hover{
-    background:  #49b293;
+
+aside .filters label:hover {
+    background: var(--label-active-color);
     color: white;
 }
-aside .sorting{
-    text-align: center;
-}
-aside .sorting li{
+
+aside .sorting li {
     margin: 10px;
 }
-aside .sorting input[type=text], input[type=number], select{
+
+aside .sorting input[type=text], input[type=number], select {
     /*width: 100%;*/
     padding: 12px 20px;
     margin: 8px 0;
@@ -53,9 +66,11 @@ aside .sorting input[type=text], input[type=number], select{
     border-radius: 4px;
     box-sizing: border-box;
 }
-aside .sorting button:hover{
-    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+
+aside .sorting button:hover {
+    box-shadow: 0 12px 16px 0 rgba(0, 0, 0, 0.24), 0 17px 50px 0 rgba(0, 0, 0, 0.19);
 }
+
 /*filter systeem*/
 [value="All"]:checked ~ aside .filters [for="All"],
 [value="Chicken"]:checked ~ aside .filters [for="Chicken"],
@@ -63,7 +78,7 @@ aside .sorting button:hover{
 [value="Haram"]:checked ~ aside .filters [for="Haram"],
 [value="Vegan"]:checked ~ aside .filters [for="Vegan"],
 [value="GlutenFree"]:checked ~ aside .filters [for="GlutenFree"] {
-    background: #49b293;
+    background: var(--label-active-color);
     color: white;
 }
 
@@ -75,32 +90,36 @@ aside .sorting button:hover{
 [value="Spicy"]:checked ~ article .products section:not([data-category~="Spicy"]),
 [value="Haram"]:checked ~ article .products section:not([data-category~="Haram"]),
 [value="Vegan"]:checked ~ article .products section:not([data-category~="Vegan"]),
-[value="GlutenFree"]:checked ~ article .products section:not([data-category~="GlutenFree"]){
+[value="GlutenFree"]:checked ~ article .products section:not([data-category~="GlutenFree"]) {
     display: none;
 }
+
 [value="All"]:checked ~ .products2 [data-category] {
     display: block;
 }
+
 [value="Chicken"]:checked ~ article .products2 section:not([data-category~="Chicken"]),
 [value="Spicy"]:checked ~ article .products2 section:not([data-category~="Spicy"]),
 [value="Haram"]:checked ~ article .products2 section:not([data-category~="Haram"]),
 [value="Vegan"]:checked ~ article .products2 section:not([data-category~="Vegan"]),
-[value="GlutenFree"]:checked ~ article .products2 section:not([data-category~="GlutenFree"]){
+[value="GlutenFree"]:checked ~ article .products2 section:not([data-category~="GlutenFree"]) {
     display: none;
 }
+
 [value="All"]:checked ~ .products3 [data-category] {
     display: block;
 }
+
 [value="Chicken"]:checked ~ article .products3 section:not([data-category~="Chicken"]),
 [value="Spicy"]:checked ~ article .products3 section:not([data-category~="Spicy"]),
 [value="Haram"]:checked ~ article .products3 section:not([data-category~="Haram"]),
 [value="Vegan"]:checked ~ article .products3 section:not([data-category~="Vegan"]),
-[value="GlutenFree"]:checked ~ article .products3 section:not([data-category~="GlutenFree"]){
+[value="GlutenFree"]:checked ~ article .products3 section:not([data-category~="GlutenFree"]) {
     display: none;
 }
 
 
-.products{
+.products {
     display: grid;
     /*grid-template-columns: repeat(3, 1fr);*/
     grid-template-columns: 27% 27% 27%;
@@ -109,7 +128,8 @@ aside .sorting button:hover{
     justify-content: center;
     justify-items: center;
 }
-.products2, .products3{
+
+.products2, .products3 {
     display: grid;
     /*grid-template-columns: repeat(3, 1fr);*/
     grid-template-columns: 21% 21% 21% 21%;
@@ -118,7 +138,8 @@ aside .sorting button:hover{
     justify-content: center;
     justify-items: center;
 }
-#pizzas, #pastas, #paninis{
+
+#pizzas, #pastas, #paninis {
     margin-top: 60px;
     grid-column: 1 / -1;
     text-align: center;
@@ -126,12 +147,14 @@ aside .sorting button:hover{
     font-family: 'Arbutus Slab', serif;
     font-weight: inherit;
 }
-.products section a img, .products2 section a img, .products3 section a img{
+
+.products section a img, .products2 section a img, .products3 section a img {
     grid-area: foto;
     border-top-left-radius: 15px;
     border-top-right-radius: 15px;
 }
-.products section a h4, .products2 section a h4, .products3 section a h4{
+
+.products section a h4, .products2 section a h4, .products3 section a h4 {
     grid-area: naam;
     font-size: 1.17em;
     color: black;
@@ -139,7 +162,8 @@ aside .sorting button:hover{
     margin-block-end: 1em;
     text-transform: uppercase;
 }
-.products section a, .products2 section a, .products3 section a{
+
+.products section a, .products2 section a, .products3 section a {
     grid-area: FO;
     align-self: start;
     display: grid;
@@ -151,11 +175,13 @@ aside .sorting button:hover{
     align-content: center;
     text-decoration: none;
 }
-.products section .prijs, .products2 section .prijs, .products3 section .prijs{
+
+.products section .prijs, .products2 section .prijs, .products3 section .prijs {
     grid-area: PR;
     margin: 0;
 }
-.products section .description, .products2 section .description, .products3 section .description{
+
+.products section .description, .products2 section .description, .products3 section .description {
     grid-area: DE;
     margin: 1% 0;
     width: 90%;
@@ -163,21 +189,25 @@ aside .sorting button:hover{
     white-space: pre-line;
     text-align: center;
 }
-.products section .size{
+
+.products section .size {
     grid-area: SI;
     margin: 2%;
 }
-.products section .quantity{
+
+.products section .quantity {
     grid-area: QT;
     margin: 2% -39% 2% 2%;
 }
-.products section button, .products2 section button, .products3 section button{
+
+.products section button, .products2 section button, .products3 section button {
     grid-area: AD;
     margin: 2% 2% 2% -40%;
     display: grid;
     justify-items: start;
 }
-.products section, .products2 section, .products3 section{
+
+.products section, .products2 section, .products3 section {
     display: grid;
     grid-template-areas:
             "FO FO"
@@ -191,14 +221,15 @@ aside .sorting button:hover{
     align-items: center;
     padding: 0 0 4%;
     border-radius: 20px;
-    box-shadow: rgb(0 0 0 / 15%) 0 0.5px 10px 0;
+    box-shadow: var(--box-shadow);
 }
-.products section{
+
+.products section {
     grid-template-columns: 125px 125px;
 }
 
 /*select size styling src: https://codepen.io/5t3ph/pen/MWyyYNz*/
-.products section .size select,  .products section .quantity select, .descriptionDetail .size select, .descriptionDetail .quantity select, #form #productSelect select, #form #sizeSelect select{
+.products section .size select, .products section .quantity select, .descriptionDetail .size select, .descriptionDetail .quantity select, #form #productSelect select, #form #sizeSelect select {
     background-color: transparent;
     border: none;
     padding: 0;
@@ -211,9 +242,11 @@ aside .sorting button:hover{
     z-index: 1;
     outline: none;
 }
-.products section .size select::-ms-expand, .products section .quantity select::-ms-expand, .descriptionDetail .size select::-ms-expand, .descriptionDetail .quantity select::-ms-expand,  #form #productSelect select::-ms-expand, #form #sizeSelect select::-ms-expand{
+
+.products section .size select::-ms-expand, .products section .quantity select::-ms-expand, .descriptionDetail .size select::-ms-expand, .descriptionDetail .quantity select::-ms-expand, #form #productSelect select::-ms-expand, #form #sizeSelect select::-ms-expand {
     display: none;
 }
+
 .products section .size, .products section .quantity, .descriptionDetail .size, .descriptionDetail .quantity, #form #productSelect, #form #sizeSelect {
     display: grid;
     grid-template-areas: "select";
@@ -229,13 +262,16 @@ aside .sorting button:hover{
     line-height: 1;
     background-color: #fff;
 }
-.products section .quantity{
+
+.products section .quantity {
     min-width: 68px;
 }
-.products section .size select, .size::after, .products section .quantity select, .quantity::after, .descriptionDetail .size select,.descriptionDetail .quantity select, #form #productSelect select, #form #sizeSelect select {
+
+.products section .size select, .size::after, .products section .quantity select, .quantity::after, .descriptionDetail .size select, .descriptionDetail .quantity select, #form #productSelect select, #form #sizeSelect select {
     grid-area: select;
 }
-.products select .size:not(.size--multiple)::after, .products select .quantity:not(.size--multiple)::after, .descriptionDetail .size:not(.size--multiple)::after, .descriptionDetail .quantity:not(.size--multiple)::after{
+
+.products select .size:not(.size--multiple)::after, .products select .quantity:not(.size--multiple)::after, .descriptionDetail .size:not(.size--multiple)::after, .descriptionDetail .quantity:not(.size--multiple)::after {
     content: "";
     justify-self: end;
     width: 0.8em;
@@ -243,7 +279,8 @@ aside .sorting button:hover{
     background-color: #777;
     clip-path: polygon(100% 0%, 0 0%, 50% 100%);
 }
-.products section .size select:focus + .focus,  .products section .quantity select:focus + .focus, .descriptionDetail .size select:focus + .focus, .descriptionDetail .quantity select:focus + .focus, #form #productSelect select:focus + .focus, #form #sizeSelect select:focus + .focus{
+
+.products section .size select:focus + .focus, .products section .quantity select:focus + .focus, .descriptionDetail .size select:focus + .focus, .descriptionDetail .quantity select:focus + .focus, #form #productSelect select:focus + .focus, #form #sizeSelect select:focus + .focus {
     position: absolute;
     top: -1px;
     left: -1px;
@@ -252,67 +289,72 @@ aside .sorting button:hover{
     border: 2px solid blue;
     border-radius: inherit;
 }
-.products section .size select[multiple] option, .products section .quantity select[multiple] option, .descriptionDetail .size select[multiple] option, .descriptionDetail .quantity select[multiple] option, #form #productSelect select[multiple] option, #form #sizeSelect select[multiple] option{
+
+.products section .size select[multiple] option, .products section .quantity select[multiple] option, .descriptionDetail .size select[multiple] option, .descriptionDetail .quantity select[multiple] option, #form #productSelect select[multiple] option, #form #sizeSelect select[multiple] option {
     white-space: normal;
     outline-color: blue;
 }
+
 /*Add button css*/
-.products section button, .products2 section button, .products3 section button, .descriptionDetail button, #form #submitSelect input, aside .sorting button{
-    background-color: #4CAF50; /* Green */
+.products section button, .products2 section button, .products3 section button, .descriptionDetail button, #form #submitSelect input, aside .sorting button {
+    background-color: #4CAF50; /* LightGreen */
     border: none;
     color: white;
     padding: 10px 22px;
-    text-align: center;
     text-decoration: none;
     border-radius: 8px;
     font-size: 16px;
     cursor: pointer;
     transition-duration: 0.4s;
 }
-.products section button:hover, .products2 section button:hover, .products3 section button:hover, .descriptionDetail button:hover, #form #submitSelect input:hover{
-    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24),0 17px 50px 0 rgba(0,0,0,0.19);
+
+.products section button:hover, .products2 section button:hover, .products3 section button:hover, .descriptionDetail button:hover, #form #submitSelect input:hover {
+    box-shadow: 0 12px 16px 0 rgba(0, 0, 0, 0.24), 0 17px 50px 0 rgba(0, 0, 0, 0.19);
 }
-.products2 section button, .products3 section button{
+
+.products2 section button, .products3 section button {
     margin-right: 20px;
 }
 
 /*------PASTAS & PANINIS------*/
-/* Add this CSS for the sold-out label */
 .products section.sold-out, .products section.new-arrival, .products section.limited-edition {
     position: relative; /* Ensure the parent section is positioned */
 }
+
 .products section.sold-out::before {
     content: "Sold Out";
     display: block;
     position: absolute;
     top: 10px;
     right: 10px;
-    background-color: #999; /* Adjust the background color */
-    color: #fff; /* Adjust the text color */
+    background-color: #999;
+    color: #fff;
     padding: 5px;
     border-radius: 5px;
     z-index: 1;
 }
+
 .products section.new-arrival::before {
     content: "New Arrival";
     display: block;
     position: absolute;
     top: 10px;
     right: 10px;
-    background-color: orangered; /* Adjust the background color */
-    color: #fff; /* Adjust the text color */
+    background-color: orangered;
+    color: #fff;
     padding: 5px;
     border-radius: 5px;
     z-index: 1;
 }
+
 .products section.limited-edition::before {
     content: "Limited Edition";
     display: block;
     position: absolute;
     top: 10px;
     right: 10px;
-    background-color: yellow; /* Adjust the background color */
-    color: black; /* Adjust the text color */
+    background-color: yellow;
+    color: black;
     padding: 5px;
     border-radius: 5px;
     z-index: 1;

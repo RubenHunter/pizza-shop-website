@@ -1,12 +1,44 @@
 === HTML_Semantiek_inhoud ===
 *** Semi-verboden_tags ***
 html\bestel.html
-	[Semi-verboden tag] <div>: 19; 21; 22; 42; 43; 52; 80
+	[Semi-verboden tag] <div>: 18; 20; 21; 41; 42; 51; 79
+html\productDetails\paniniCaprese.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 88; 101; 156; 185
+html\productDetails\paniniChickenCajun.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 88; 101; 156; 185
+html\productDetails\paniniChickenPepper.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 88; 101; 156; 185
+html\productDetails\paniniHam&Cheese.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 88; 101; 156; 185
+html\productDetails\pastaBolognese.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 87; 146; 175
+html\productDetails\pastaCreamyPolo.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 87; 146; 175
+html\productDetails\pastaPestoChicken.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 88; 147; 176
+html\productDetails\pastaScampi.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 87; 146; 175
+html\productDetails\pizzaBBQChicken.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 89; 97; 130; 138; 162; 170; 194; 202; 226; 234; 261; 269; 286; 315
+html\productDetails\pizzaBBQGrill.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 90; 98; 131; 139; 163; 171; 195; 203; 227; 235; 262; 270; 287; 316
+html\productDetails\pizzaChickenKebab.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 90; 98; 131; 139; 163; 171; 195; 203; 227; 235; 262; 270; 287; 316
+html\productDetails\pizzaGlutenFreeAmerican.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 90; 98; 131; 139; 163; 171; 195; 203; 227; 235; 262; 270; 287; 316
+html\productDetails\pizzaHam.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 89; 97; 130; 138; 162; 170; 194; 202; 226; 234; 261; 269; 286; 315
 html\productDetails\pizzaHawaii.html
-	[Semi-verboden tag] <div>: 18; 20; 21; 42; 43; 123; 131; 155; 163; 187; 195; 219; 227; 253; 261; 278; 306
+	[Semi-verboden tag] <div>: 17; 19; 20; 41; 42; 87; 95; 129; 137; 161; 169; 193; 201; 225; 233; 260; 268; 285; 314
+html\productDetails\pizzaHotSpicy.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 88; 96; 129; 137; 161; 169; 193; 201; 225; 233; 260; 268; 285; 314
 html\productDetails\pizzaMargherita.html
-	[Semi-verboden tag] <div>: 18; 20; 21; 43; 44; 89; 97; 129; 137; 161; 169; 192; 200; 223; 231; 255; 263; 280; 308
+	[Semi-verboden tag] <div>: 18; 20; 21; 43; 44; 89; 97; 129; 137; 161; 169; 192; 200; 223; 231; 256; 264; 281; 310
+html\productDetails\pizzaPepperoni.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 42; 43; 89; 97; 130; 138; 163; 171; 195; 203; 227; 235; 262; 270; 287; 316
+html\productDetails\pizzaSpicyChickenMix.html
+	[Semi-verboden tag] <div>: 17; 19; 20; 41; 42; 89; 97; 130; 138; 162; 170; 194; 202; 226; 234; 258; 266; 283; 311
 html\products.html
-	[Semi-verboden tag] <div>: 20; 22; 23; 45; 46; 167; 175; 200; 208; 233; 241; 266; 274; 299; 307; 334; 342; 367; 375; 400; 408; 433; 441; 466; 474; 588; 616
+	[Semi-verboden tag] <div>: 19; 21; 22; 44; 45; 167; 175; 200; 208; 233; 241; 266; 274; 299; 307; 335; 343; 368; 376; 401; 409; 435; 443; 468; 476; 590; 619
 index.html
-	[Semi-verboden tag] <div>: 20; 22; 23; 46; 47; 54; 152; 179
+	[Semi-verboden tag] <div>: 19; 21; 22; 45; 46; 51; 153; 181
