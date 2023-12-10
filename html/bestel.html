@@ -2,14 +2,19 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Bestel</title>
+    <title>Ruben's Diner |Bestel</title>
     <link rel="icon" type="image/ico" href="../media/favicon.ico">
     <link href="../css/main.css" rel="stylesheet">
     <link href="../css/bestel.css" rel="stylesheet">
+    <link href="../css/products.css" rel="stylesheet">
+    <link href="../css/productDetails.css" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <script src="../scripts/formValidation.js" defer></script>
+    <script src="../scripts/data.js" defer></script>
+    <script src="../scripts/form.js" defer></script>
 
 </head>
 <body>
@@ -45,7 +50,60 @@
     </div>
 </header>
 <main>
+    <article>
+        <h2 class="text-center">Order</h2>
+        <form action="bevestiging.html" method="get" id="form">
+            <p id="productSelect">
+                <select id="product" name="product">
+                </select>
+            </p>
+            <input type="hidden" id="information" name="information" value="hiddenValue">
+            <p id="nameSelect">
+                <label for="name">*Name:</label>
+                <input type="text" id="name" name="name" required>
+                <span class="error" id="name-error"></span>
+            </p>
 
+            <p id="emailSelect">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <span class="error" id="email-error"></span>
+            </p>
+
+            <p id="addressSelect">
+                <label for="address">*Address:</label>
+                <input type="text" id="address" name="address" required>
+            </p>
+            <p id="amountSelect">
+                <label for="amount">Amount:</label>
+                <input type="number" value="1" min="0" max="9" id="amount" name="amount">
+            </p>
+            <p id="sizeSelect">
+                <select id="size" name="size">
+                    <option value="Regular">Regular (25cm)</option>
+                    <option value="Medium">Medium (30cm)</option>
+                    <option value="Large">Large (35cm)</option>
+                    <option value="XXL">XXL (40cm)</option>
+                </select>
+            </p>
+            <p id="deliverySelect">
+                <label for="delivery">Fast Delivery:</label>
+                <input type="checkbox" id="delivery" name="delivery">
+            </p>
+            <p id="messageSelect">
+                <label for="message">Message (specify delivery):</label>
+                <textarea id="message" name="message" rows="4" cols="50" minlength="5" maxlength="500"></textarea>
+            </p>
+            <p id="IBANSelect">
+                <label for="iban">*IBAN:</label>
+                <input type="text" id="iban" name="iban" pattern="^BE\d{2} \d{4} \d{4} \d{4}$" required>
+            </p>
+            <p id="submitSelect">
+                <input type="submit" value="Submit">
+                <span class="error" id="submit_error"></span>
+            </p>
+        </form>
+    </article>
 </main>
 <footer>
     <div class="footer">

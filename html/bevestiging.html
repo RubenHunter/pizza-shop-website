@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ruben's Diner |Bevestiging</title>
+    <link rel="icon" type="image/ico" href="../media/favicon.ico">
+    <link href="../css/main.css" rel="stylesheet">
+    <link href="../css/bestel.css" rel="stylesheet">
+    <link href="../css/products.css" rel="stylesheet">
+    <link href="../css/productDetails.css" rel="stylesheet">
+    <link href="../css/bevestiging.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="../scripts/data.js" defer></script>
+    <script src="../scripts/formResult.js" defer></script>
+    <script src="../scripts/confirmation.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<h1 class="hidetitle">Bevestiging</h1>
+<header>
+    <div id="banner1" class="banner"></div>
+    <!--<img src="https://static.takeaway.com/images/generic/heroes/271/271_italian_pizza_87.jpg" id="banner" alt="banner">-->
+    <div class="bannerLogo">
+        <div class="dinerLogo">
+            <img src="../media/Logo.png" alt="Logo">
+        </div>
+    </div>
+    <nav id="navbar">
+        <h2 class="hidetitle">Menu</h2>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)">Category</a>
+                <ul class="dropdown-content">
+                    <li><a href="products.html#pizzas">Pizza</a></li>
+                    <li><a href="products.html#pastas">Pasta</a></li>
+                    <li><a href="products.html#paninis">Panini</a></li>
+                </ul>
+            </li>
+            <li><a class="active" href="bestel.html">Bestel</a></li>
+        </ul>
+    </nav>
+    <div class="page-title foodBanner">
+        <div class="container text-center">
+            <p>Bevestiging</p>
+        </div>
+    </div>
+</header>
+<main>
+    <section class="summary">
+        <h2 class="text-center">Summary order</h2>
+        <p id="nameOrder" class="orderSep">
+            Name: <span id="name"></span>
+        </p>
+        <p class="orderSep" id="emailOrder">
+            Email: <span id="email"></span>
+        </p>
+        <p id="addressOrder" class="orderSep">
+            Address: <span id="address"></span>
+        </p>
+        <p id="productTitle" class="text-center">Product order</p>
+
+        <div id="product_information">
+
+        </div>
+
+        <p id="amountOrder" class="orderSep">
+            Amount: <span id="amount"></span>
+        </p>
+        <p id="sizeOrder" class="orderSep">
+            Size: <span id="size"></span>
+        </p>
+        <p id="deliveryOrder" class="orderSep">
+            Fast delivery: <span id="delivery"></span>
+        </p>
+        <p id="IBANOrder" class="orderSep">
+            IBAN: <span id="iban"></span>
+        </p>
+        <p id="messageOrder">
+            Message: <br>
+            <textarea id="message" name="message" rows="4" cols="50" minlength="5" maxlength="500" readonly></textarea>
+        </p>
+    </section>
+</main>
+<footer>
+    <div class="footer">
+        <img  class="LO" src="../media/Logo.png" alt="Logo">
+
+        <p class="BE">Hey my name is Ruben Moons i am 18 years old and run my own Italic food business. I am in my 1st year of studying IT in Karel De Grote Antwerpen</p>
+
+        <p class="T1">Opening hours</p>
+
+        <p class="BO1">
+            Mon-Tue: 11:AM - 4PM
+
+            Wednesday : Closed
+
+            Thu-Fri : 11:AM - 4PM
+
+            Sat-Sun : Closed</p>
+
+        <p class="T2">Contact info</p>
+        <address>
+            <p class="BO2">Van Beethovenstraat 1, 2600 Antwerp
+                ruben.moons.1@student.kdg.be
+            </p>
+        </address>
+
+        <p class="T3">Subscribe</p>
+
+        <button class="BO3">Subscribe now</button>
+
+        <p class="hidetitle">Socials</p>
+        <div class="SO">
+            <img id="insta" src="../media/instagram.png" alt="Instagram" >
+
+            <img id="fb" src="../media/facebook.png" alt="Facebook" >
+
+            <img id="twitter" src="../media/twitter.png" alt="Twitter" >
+
+            <img id="share" src="../media/share.png" alt="Share" >
+
+            <img id="snap" src="../media/snapchat.png" alt="Snapchat" >
+
+            <img id="gmail" src="../media/gmail.png" alt="Gmail" >
+        </div>
+
+
+
+        <p class="hidetitle">Copyright</p>
+        <p class="CO">All Rights Reserved. © 2022 - 2024 Ruben's Diner</p>
+
+
+    </div>
+
+</footer>
+<script src="../scripts/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+.orderSep{
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+#productTitle{
+    font-size: 1.3em;
+    font-family: 'Athiti', sans-serif;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.summary{
+    display: grid;
+    margin: 70px 20%;
+    padding: 35px 60px;
+    box-shadow: rgb(0 0 0 / 15%) 0 0.5px 10px 0;
+    border-radius: 15px;
+}
+#product_information{
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    margin: 30px 100px;
+    box-shadow: rgb(0 0 0 / 15%) 0 0.5px 10px 0;
+    border-radius: 15px;
+}
+#product_information h3{
+    text-align: center;
+}
+.grid-item{
+    text-align: center;
+}
+@media screen and (max-width: 1200px){
+    .summary{
+        margin: 70px 30px;
+    }
+}
+@media screen and (max-width: 780px){
+    .summary #product_information .grid-container img{
+        width: 100%;
+    }
+    #product_information{
+        margin: 30px 0;
+    }
+}
+@media screen and (max-width: 580px){
+    .summary{
+        margin: 70px 0;
+        padding: 30px 5px;
+    }
+    #messageOrder textarea{
+        width: 80%;
+    }
+    .orderSep{
+        grid-template-columns: 100%;
+    }
+}

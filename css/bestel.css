@@ -1,0 +1,110 @@
+span{
+    font-size: 0.7em;
+    font-style: italic;
+}
+input[type=text], input[type=email], input[type=number]{
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #777;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+#productSelect{
+    grid-area: PI;
+}
+#nameSelect{
+    grid-area: NA;
+    margin-left: 40%;
+    display: grid;
+}
+#emailSelect{
+    grid-area: EM;
+    margin-right: 40%;
+    display: grid;
+}
+#addressSelect{
+    grid-area: AD;
+}
+#amountSelect{
+    grid-area: QT;
+    margin-left: 40%;
+}
+#sizeSelect{
+    grid-area: SI;
+    margin-right: 40%;
+}
+#deliverySelect{
+    grid-area: FA;
+}
+#messageSelect{
+    grid-area: MS;
+    display: grid;
+    justify-items: center;
+}
+#IBANSelect{
+    grid-area: IB;
+}
+#submitSelect{
+    grid-area: SU;
+    display: grid;
+}
+
+article form{
+    display: grid;
+    margin: 20px 25% 70px;
+    padding: 20px 0 20px;
+    grid-template-areas:
+            "PI PI"
+            "NA EM"
+            "AD AD"
+            "QT SI"
+            "FA FA"
+            "MS MS"
+            "IB IB"
+            "SU SU";
+    justify-items: center;
+    align-items: center;
+    box-shadow: rgb(0 0 0 / 15%) 0 0.5px 10px 0;
+    border-radius: 15px;
+    grid-template-rows: 1fr 1fr 1fr 1fr 0.5fr 1.5fr 1fr 1fr;
+}
+.valid_bg{
+    background-color: lightgreen;
+}
+@media screen and (max-width: 1120px) {
+    article form{
+        margin: 20px 5% 70px;
+    }
+}
+@media screen and (max-width: 630px) {
+    article form{
+        grid-template-areas:
+                "PI"
+                "NA"
+                "EM"
+                "AD"
+                "QT"
+                "SI"
+                "FA"
+                "MS"
+                "SU";
+        grid-template-rows: auto;
+    }
+    #nameSelect{
+        margin: 0;
+    }
+    #emailSelect{
+        margin: 0;
+    }
+    #amountSelect{
+        margin: 0;
+    }
+    #sizeSelect{
+        margin: 0;
+    }
+    #messageSelect textarea{
+        width: 80%;
+    }
+}
